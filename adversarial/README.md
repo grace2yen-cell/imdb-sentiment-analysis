@@ -180,3 +180,4 @@
 - Li et al., [BERT-ATTACK: Adversarial Attack Against BERT Using BERT](https://arxiv.org/abs/2004.09984), EMNLP 2020
 - Mozes et al., [Frequency-Guided Word Substitutions for Detecting Textual Adversarial Examples](https://aclanthology.org/2021.eacl-main.13), EACL 2021
 - 데이터: [Large Movie Review Dataset](https://ai.stanford.edu/~amaas/data/sentiment/) (Maas et al., ACL 2011)
+- 코드와 문서 작성에 AI 도구(Claude)를 활용했습니다.

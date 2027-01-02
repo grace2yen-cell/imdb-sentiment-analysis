@@ -40,10 +40,20 @@ TF-IDF로 텍스트를 벡터로 바꾸고 Random Forest로 분류하며, GridSe
 ### 로컬
 ```bash
 pip install numpy scikit-learn matplotlib seaborn jupyter
+pip install nltk pandas   # 추가 실험(adversarial/)에 필요
 jupyter notebook imdb_sentiment_analysis.ipynb
 ```
 
 첫 실행 때 데이터셋(약 80MB)을 내려받아 `./aclImdb/`에 압축을 풉니다. 이 폴더는 `.gitignore`로 저장소에서 제외되어 있습니다.
+
+## 추가 실험: 모델 공격과 방어
+
+단어 몇 개를 유의어로 바꿔 이 모델을 속이는 공격과, 그런 공격을 찾아내는 방어를 실험했습니다.
+
+- **공격:** 리뷰 단어의 최대 10%를 바꾸자 정확도가 79.8%에서 34.2%로 떨어졌습니다. 다만 성공한 공격 20개를 직접 확인했을 때 뜻이 유지된 것은 9개였습니다.
+- **방어:** 빠른 검사와 정밀 검사를 이어 붙인 하이브리드 방어는 두 종류의 공격을 각각 65.7%와 68.6% 찾아냈습니다.
+
+자세한 내용: [adversarial/README.md](adversarial/README.md)
 
 ## 한계와 개선 방향
 
