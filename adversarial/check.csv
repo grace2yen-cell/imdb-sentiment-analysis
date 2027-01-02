@@ -1,0 +1,21 @@
+﻿번호,정답,바꾼 단어 수,바꾼 단어,뜻 유지(O/X),자연스러움(O/X)
+69,긍정,12,"well→good, also→too, series→serial, atmosphere→ambiance, tripe→trash, excellent→fantabulous, subtle→elusive, now→nowadays, voice→vocalization, later→after, still→nevertheless, course→line",X,X
+359,부정,6,"acting→playing, lame→game, bad→big, attempt→attack, awful→atrocious, get→become",X,X
+421,부정,2,"cheap→inexpensive, total→full",O,X
+267,긍정,1,great→outstanding,O,X
+565,부정,1,nothing→nil,O,X
+495,부정,1,poor→hapless,O,X
+554,부정,3,"bad→big, crap→dirt, nothing→nil",X,X
+432,부정,2,"bad→big, lame→square",X,X
+545,부정,1,bad→big,X,O
+463,부정,8,"call→name, nothing→nil, see→realize, curiosity→wonder, account→story, feeling→impression, dangerous→unsafe, now→today",O,X
+172,긍정,12,"touching→affecting, tragic→tragical, remarkable→singular, hilarious→uproarious, simple→elementary, life→living, yet→hitherto, happy→felicitous, undertake→attempt, sole→only, emphasize→accent, make→get",O,X
+319,부정,1,kind→form,O,O
+485,부정,2,"mess→messiness, bad→big",X,X
+561,부정,2,"horrible→atrocious, bad→big",X,O
+334,부정,18,"waste→wastefulness, time→clip, acting→playing, reason→ground, nothing→nil, obviously→evidently, bad→big, hot→raging, really→genuinely, gang→ring, bathroom→john, script→playscript, then→so, club→society, fire→discharge, house→firm, young→new, place→property",X,X
+299,긍정,6,"new→novel, role→office, great→outstanding, score→mark, enough→decent, lot→mess",X,X
+429,부정,1,boring→slow,O,O
+133,긍정,11,"simple→elementary, ever→always, cast→mold, stumble→trip, guy→hombre, get→go, see→understand, story→tale, want→desire, real→existent, scary→chilling",X,X
+180,긍정,19,"still→nevertheless, stunning→arresting, family→household, someone→soul, several→respective, course→line, lot→deal, type→case, subject→content, keep→maintain, make→get, class→form, land→ground, good→full, year→twelvemonth, job→line, youngster→kid, champion→hero, idol→god",X,X
+508,부정,4,"waste→wastefulness, horrible→atrocious, barely→hardly, script→book",O,X
